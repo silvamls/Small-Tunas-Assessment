@@ -106,11 +106,6 @@ Files of each model kept in `SS3/scenarios/<model>/`:
 3. Clone the repository and set the working directory in the script (`setwd(...)`, near the top) to the repository folder.
 4. Run `SmallTunas_StockAssessment_SouthwestAtlantic.R`. Running all 63 models takes several hours; models run in parallel (`doParallel`).
 
-The packages `keras` and `tensorflow` are loaded at the top of the script but are only needed for an exploratory LSTM catch-reconstruction section, which is commented out and was not used in the manuscript.
-
-## Note on F/FMSY
-
-In the SS3 starter files, fishing mortality is reported relative to FMSY (`F_std_units = 1`, `F_std_basis = 2`), so the `F_<year>` derived quantity is already F/FMSY. An earlier version of the script divided this value by FMSY a second time; this was corrected (sections marked `[CORRIGIDO]` in the script), and the corrected values are in `management_metrics_out_corrigido.csv`.
 
 ## Data sources
 
